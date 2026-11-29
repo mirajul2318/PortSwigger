@@ -35,7 +35,7 @@ A 10-second delay occurs, indicating PostgreSQL.
 Use the successful payload in the `TrackingId` cookie:
 
 ```sql
-'|| (SELECT pg_sleep(10)) ||'
+'|| (pg_sleep(10)) ||'
 ```
 
 The application takes approximately 10 seconds to respond, confirming the time-based SQL injection.
